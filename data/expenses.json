@@ -21,6 +21,13 @@
     "date": "2026-10-10"
   },
   {
+    "id": "fbdef30d-e2bb-467b-91d7-265cd328e1da",
+    "title": "Game",
+    "amount": 60,
+    "category": "Fun",
+    "date": "2026-10-10"
+  },
+  {
     "id": "9",
     "title": "Bus pass",
     "amount": 60,
@@ -33,6 +40,13 @@
     "amount": 110,
     "category": "Shopping",
     "date": "2026-10-06"
+  },
+  {
+    "id": "fbdef30d-e2bb-467b-91d7-265cd328e1db",
+    "title": "Doctor visit",
+    "amount": 50,
+    "category": "Health",
+    "date": "2026-10-05"
   },
   {
     "id": "7",
@@ -84,10 +98,10 @@
     "date": "2026-09-01"
   },
   {
-    "id": "3d2fbde2-b2f1-4b8e-af1d-be9c3fdca639",
-    "title": "video game",
-    "amount": 60,
-    "category": "Fun",
-    "date": "2026-11-26"
+    "id": "633595f8-9674-4cc6-963c-4ec5fb65c3c7",
+    "title": "Medicine",
+    "amount": 25,
+    "category": "Health",
+    "date": "2026-10-16"
   }
 ]
