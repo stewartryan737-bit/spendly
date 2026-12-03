@@ -7,11 +7,11 @@ export async function GET() {
 }
 
 export async function POST(request) {
- const data = await request.json();
- const error = validateExpense(data);
- if (error) {
-   return Response.json({ error }, { status: 400 });
- }
- const expense = await createExpense(data);
- return Response.json(expense, { status: 201 });
+  const data = await request.json();
+  const error = validateExpense(data);
+  if (error) {
+    return Response.json({ error }, { status: 400 });
+  }
+  const expense = await createExpense(data);
+  return Response.json(expense, { status: 201 });
 }

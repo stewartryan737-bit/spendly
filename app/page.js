@@ -75,7 +75,7 @@ export default async function HomePage({ searchParams }) {
               <div>
                 <p className="expense-title">{expense.title}</p>
                 <p className="muted">
-                  ${expense.category} . {expense.date}{" "}
+                  {expense.category} . {expense.date}{" "}
                 </p>
               </div>
               <p className="expense-amount">{formatMoney(expense.amount)}</p>

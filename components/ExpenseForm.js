@@ -31,7 +31,7 @@ export default function ExpenseForm({ expense }) {
       setError(data.error);
       return;
     }
-    router.push("/");
+    router.push(`/?month=${date.slice(0, 7)}`);;
   }
 
   return (
